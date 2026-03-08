@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Women's Day</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right,#ff9a9e,#fad0c4);
+    text-align:center;
+    padding-top:120px;
+}
+
+.card{
+    background:white;
+    width:420px;
+    margin:auto;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+h2{
+    color:#e91e63;
+}
+
+button{
+    margin-top:20px;
+    padding:10px 25px;
+    border:none;
+    border-radius:8px;
+    background:#e91e63;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+<h1>🌸 Women's Day 🌸</h1>
+
+<h2 id="name"></h2>
+<p id="flower"></p>
+<p id="quality"></p>
+
+<button onclick="nextPerson()">Next</button>
+</div>
+
+<script>
+
+let people = [
+
+{ name:"Raina", flower:"🌹 Rose", quality:"Strength and leadership" },
+{ name:"Vandana", flower:"🌸 Cherry Blossom", quality:"Grace and positivity" },
+{ name:"Jagrathi", flower:"🌼 Sunflower", quality:"Spreads happiness in the team" },
+{ name:"Swapna", flower:"🌷 Tulip", quality:"Elegant and dedicated" },
+{ name:"Mani", flower:"🌺 Hibiscus", quality:"Full of energy and enthusiasm" },
+{ name:"Sania", flower:"🌻 Daisy", quality:"Always cheerful and supportive" },
+{ name:"Sushmita", flower:"🌿 Lavender", quality:"Calm and thoughtful" },
+{ name:"Chandana", flower:"🌼 Marigold", quality:"Brightens the workplace" },
+{ name:"Deekshitha", flower:"🌺 Orchid", quality:"Excellence and uniqueness" },
+{ name:"Shalini", flower:"🌸 Lotus", quality:"Resilient and inspiring" },
+{ name:"Kavitha", flower:"🌼 Lily", quality:"Kind and supportive" },
+{ name:"Arpita", flower:"🌸 Jasmine", quality:"Warm and friendly nature" }
+
+];
+
+let index = 0;
+
+function showPerson(){
+
+if(index < people.length){
+document.getElementById("name").innerText = people[index].name;
+document.getElementById("flower").innerText = people[index].flower;
+document.getElementById("quality").innerText = people[index].quality;
+}
+else{
+document.getElementById("name").innerText = "💐 To Our Amazing Team";
+document.getElementById("flower").innerText = "";
+document.getElementById("quality").innerText =
+"Happy Women's Day to the 12 wonderful women who make our team stronger, brighter, and more inspiring every day!";
+}
+
+}
+
+function nextPerson(){
+
+index++;
+
+if(index > people.length){
+index = 0;
+}
+
+showPerson();
+
+}
+
+showPerson();
+
+</script>
+
+</body>
+</html>
